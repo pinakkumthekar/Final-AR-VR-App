@@ -1,0 +1,6 @@
+{
+  "name": "BrickShip AR",
+  "description": "Mobile-first WebAR flight experience for a brick-built toy spaceship powered by Three.js and WebXR hit testing.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
